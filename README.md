@@ -11,7 +11,7 @@ Custom Minecraft server software, web services, and supporting resources for the
 | [ERRSAMCCore](https://github.com/DB-ERRSA/ERRSAMCCore) | Core server commands and integrations |
 | [PlayerInitialization](https://github.com/DB-ERRSA/PlayerInitialization) | Player initialization and verification |
 | [VIPBridge](https://github.com/DB-ERRSA/VIPBridge) | VIP-related integration |
-| [EventBridge](https://github.com/DB-ERRSA/EventBridge) | Event-related integration |
+| [EventBridge](https://github.com/DB-ERRSA/EventBridge) | Network navigation, event scheduling, access management, and game integrations |
 | [Guilds](https://github.com/DB-ERRSA/Guilds) | Player guild system |
 | [PlayerQuests](https://github.com/DB-ERRSA/PlayerQuests) | Player quests and blueprint functionality |
 | [Rank-Progression](https://github.com/DB-ERRSA/Rank-Progression) | Rank progression |
