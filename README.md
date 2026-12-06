@@ -17,6 +17,12 @@ Custom Minecraft server software, web services, and supporting resources for the
 | [Rank-Progression](https://github.com/DB-ERRSA/Rank-Progression) | Rank progression |
 | [BannerBuilder](https://github.com/DB-ERRSA/BannerBuilder) | Banner-building features |
 
+### Developer Resources
+
+| Repository | Purpose |
+| --- | --- |
+| [EventBridge-Addons](https://github.com/DB-ERRSA/EventBridge-Addons) | Developer SDK and project template for independent EventBridge game integrations |
+
 ### Websites & Documentation
 
 | Repository | Purpose |
